@@ -10,4 +10,4 @@ There are two components of the MIDAS tutorial: the first is on RADICAL-Pilot, t
 An overview of RADICAL-Pilot:
 We will discuss how to get started with RADICAL-Pilot, followed by simple examples for RADICAL-Pilot and RADICAL-Pilot-Spark, first "locally" and then "remotely" on XSEDE supercomputers.
 
-Click here to get started and for tutorial exercises.
+Click here to get started and for [tutorial exercises](https://github.com/radical-cybertools/BioSimTutorial/blob/master/TutorialOverview.ipynb).
