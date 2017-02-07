@@ -30,5 +30,6 @@ Click here to get started and for [tutorial exercises](https://github.com/radica
 
 MDAnalysis with MIDAS/RADICAL-Pilot:
 
-Click here to get a link to the slides for MDAnalysis.
-Click here to [get started](https://becksteinlab.github.io/SPIDAL-MDAnalysis-Midas-tutorial/index.html) and for [tutorial exercises](https://becksteinlab.github.io/SPIDAL-MDAnalysis-Midas-tutorial/tutorial.html)
+* Click here to get a link to the slides for MDAnalysis.
+
+* Click here to [get started](https://becksteinlab.github.io/SPIDAL-MDAnalysis-Midas-tutorial/index.html) and for [tutorial exercises](https://becksteinlab.github.io/SPIDAL-MDAnalysis-Midas-tutorial/tutorial.html)
