@@ -11,8 +11,8 @@ The second component of the tutorial will discuss how [MDAnalysis](http://www.md
 
 At the end of this tutorial, we expect you will be able to:
   * Fire-up a Spark or Hadoop cluster on your favorite HPC machine.
-*   Understand the basic concepts of task-parallel execution and be able to use RADICAL-Pilot to run task parallel applications 
-*   Perform scalable data-intensive analysis of biomolecular trajectories using MDAnalysis enhanced by MIDAS.
+  * Understand the basic concepts of task-parallel execution and be able to use RADICAL-Pilot to run task parallel applications 
+  * Perform scalable data-intensive analysis of biomolecular trajectories using MDAnalysis enhanced by MIDAS.
 
 An overview of RADICAL-Pilot:
 We will discuss how to get started with RADICAL-Pilot, followed by simple examples for RADICAL-Pilot and Pilot-Spark, first "locally" and then "remotely" on XSEDE supercomputers.
