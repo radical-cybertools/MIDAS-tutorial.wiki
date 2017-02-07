@@ -17,6 +17,7 @@ At the end of this tutorial, we expect you will be able to:
 An overview of RADICAL-Pilot:
 We will discuss how to get started with RADICAL-Pilot, followed by simple examples for RADICAL-Pilot and Pilot-Spark, first "locally" and then "remotely" on XSEDE supercomputers.
 
+Click [here](https://docs.google.com/presentation/d/1XV63QvOsl7rSpBlVvCwDTH6zxZ85RG-UBtaUMN0CbyU/edit#slide=id.p23) to get a link to the slides  
 Click here to get started and for [tutorial exercises](https://github.com/radical-cybertools/BioSimTutorial/blob/master/TutorialOverview.ipynb).
 
 MDAnalysis with MIDAS/RADICAL-Pilot:
