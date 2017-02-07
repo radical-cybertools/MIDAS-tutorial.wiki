@@ -5,7 +5,7 @@ MIDAS is the middleware for support analytical libraries, by providing:
 1. Resource management. Pilot-Hadoop for managing ABDS frameworks on HPC
 2. Coordination and communication. Pilot-Spark for supporting iterative analytical algorithms
 
-There are two components of the MIDAS tutorial: the first component focusses on infrastructure, viz., how to run ABDS capabilities on existing HPC resources.  We will introduce the concept a "Pilot Job" as an effective resource management capability and will discuss use of RADICAL-Pilot, Pilot-Spark and Pilot-Hadoop on data-intensive applications.
+There are two components of the MIDAS tutorial: the first component focusses on infrastructure, viz., how to run ABDS capabilities on existing HPC resources.  We will introduce the concept a "Pilot Job" as an effective resource management capability and will discuss use of RADICAL-Pilot, Pilot-Hadoop and Pilot-Spark on data-intensive applications.
 
 The second component of the tutorial will discuss how [MDAnalysis](http://www.mdanalysis.org/), a python Molecular Dynamics Analysis tool can use MIDAS for new functionality and higher peformance.
 
