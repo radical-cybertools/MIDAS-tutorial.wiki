@@ -1,5 +1,7 @@
 **Welcome to the Middleware for Data-intensive Analysis and Science (MIDAS) tutorial!**
 
+Ioannis Paraskevakos, Andre Luckow, Oliver Beckstein and Shantenu Jha
+
 MIDAS is the middleware for support analytical libraries, by providing:
 
 1. Resource management. Pilot-Hadoop for managing ABDS frameworks on HPC
