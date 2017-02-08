@@ -1,6 +1,6 @@
 **Welcome to the Middleware for Data-intensive Analysis and Science (MIDAS) tutorial!**
 
-Ioannis Paraskevakos, Andre Luckow, Oliver Beckstein and Shantenu Jha
+Ioannis Paraskevakos,  Oliver Beckstein, Andre Luckow and Shantenu Jha
 
 You have learnt about the high-performance libraries for data analysis (SPIDAL). MIDAS is the middleware to support these analytical libraries. It does so by enabling  ABDS frameworks to execute on HPC. Specifically, it supports:
 
