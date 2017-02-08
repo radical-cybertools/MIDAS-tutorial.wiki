@@ -19,10 +19,12 @@ At the end of this tutorial, we expect you will be able to:
   * Perform scalable data-intensive analysis of biomolecular trajectories using MDAnalysis enhanced by MIDAS.
 
 
-Click [here](https://docs.google.com/presentation/d/1XV63QvOsl7rSpBlVvCwDTH6zxZ85RG-UBtaUMN0CbyU/edit#slide=id.p23) to get a link to the slides  
-Click here to get started and for [tutorial exercises](https://github.com/radical-cybertools/BioSimTutorial/blob/master/TutorialOverview.ipynb).
+For Infrastructure Component:
 
-MDAnalysis with MIDAS/RADICAL-Pilot:
+* Click [here](https://docs.google.com/presentation/d/1XV63QvOsl7rSpBlVvCwDTH6zxZ85RG-UBtaUMN0CbyU/edit#slide=id.p23) to get a link to the slides  
+* Click here to get started and for [tutorial exercises](https://github.com/radical-cybertools/BioSimTutorial/blob/master/TutorialOverview.ipynb).
+
+For MDAnalysis with MIDAS Component:
 
 * Click here to get a link to the slides for MDAnalysis.
 
