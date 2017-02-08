@@ -7,7 +7,7 @@ You have learnt about the high-performance libraries for data analysis (SPIDAL).
 1. Resource management capabilities via Pilot-Hadoop 
 2. Coordination and communication   via Pilot-Spark 
 
-Pilot-Hadoop is used for... Pilot-Spark is used to... 
+Pilot-Hadoop is used for executing multiple applications as a resource management layer. Pilot-Spark is used to support iterative analytical algorithms.
 
 There are two components of the MIDAS tutorial: 
 * Infrastructure
