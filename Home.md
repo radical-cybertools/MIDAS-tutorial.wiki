@@ -10,12 +10,8 @@ You have learnt about the high-performance libraries for data analysis (SPIDAL).
 Pilot-Hadoop is used for executing multiple applications as a resource management layer. Pilot-Spark is used to support iterative analytical algorithms.
 
 There are two components of the MIDAS tutorial: 
-* Infrastructure
-* Applications/libraries.
-
-The first component focusses on infrastructure, viz., how to run ABDS capabilities on existing HPC resources.  We will introduce the concept a "Pilot Job" as an effective resource management capability and will discuss use of RADICAL-Pilot, Pilot-YARN and Pilot-Spark on data-intensive applications.
-
-The second component of the tutorial will discuss how [MDAnalysis](http://www.mdanalysis.org/), a python Molecular Dynamics Analysis tool can use MIDAS for new functionality and higher peformance.
+* Infrastructure: focuses on infrastructure, viz., how to run ABDS capabilities on existing HPC resources.  We will introduce the concept a "Pilot Job" as an effective resource management capability and will discuss use of RADICAL-Pilot, Pilot-Hadoop and Pilot-Spark on data-intensive applications.
+* Applications/libraries: Discusses how [MDAnalysis](http://www.mdanalysis.org/), a python Molecular Dynamics Analysis tool can use MIDAS for new functionality and higher performance.
 
 At the end of this tutorial, we expect you will be able to:
   * Fire-up a Spark or Hadoop cluster on your favorite HPC machine.
