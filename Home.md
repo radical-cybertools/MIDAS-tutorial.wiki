@@ -26,6 +26,6 @@ For Infrastructure Component:
 
 For MDAnalysis with MIDAS Component:
 
-* Click here to get a link to the slides for MDAnalysis.
+* Click [here to get a link](https://github.com/radical-cybertools/MIDAS-tutorial/blob/master/Slides/SPIDAL_MDAnalysis_Midas_Feb2017.pptx) to the slides for MDAnalysis.
 
 * Click here to [get started](https://becksteinlab.github.io/SPIDAL-MDAnalysis-Midas-tutorial/index.html) and for [tutorial exercises](https://becksteinlab.github.io/SPIDAL-MDAnalysis-Midas-tutorial/tutorial.html)
